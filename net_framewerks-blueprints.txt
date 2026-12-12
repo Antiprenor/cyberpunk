@@ -1,0 +1,12 @@
+TITLE: FRAMEWERKS archive: Foundry Row penthouse
+KEYWORDS: framewerks, framewerks construction, framewerks contruction, had di-kjall, di-kjall, hadikjall, kjall, blueprint
+SOURCE: framewerks.int/archive
+DATE: sealed
+FIREWALL: yes
+DOWNLOAD: penthouse
+
+PROJECT: Penthouse, Girder Spire
+ARCHITECT: HAD DI-KJALL
+BUILDER: FRAMEWERKS CONSTRUCTION
+
+1 file in directory.
